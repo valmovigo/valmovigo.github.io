@@ -1,147 +1,449 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Work in Progress — Coming Soon</title>
-    <!-- Google Fonts: Inter -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
-    <!-- Tailwind CSS -->
+
+    <title>Connected Exhibitions | Perceptrum²</title>
+    <meta name="description" content="Connected Exhibitions is Perceptrum²'s approach to distributed artistic experiences, where autonomous Augmented Paintings establish relationships across artworks, audiences and geographical locations.">
+    <meta name="keywords" content="Connected Exhibitions, Augmented Painting, distributed exhibition, networked art, Perceptrum, Sounding Canvas">
+    <meta name="author" content="Perceptrum²">
+    <meta name="robots" content="index, follow">
+    <link rel="canonical" href="https://www.perceptrum.net/news/connected-exhibitions.html">
+
+    <!-- Open Graph -->
+    <meta property="og:type" content="article">
+    <meta property="og:title" content="Connected Exhibitions | Perceptrum²">
+    <meta property="og:description" content="An exhibition can become more than a place where artworks are displayed: it can become a distributed artistic entity emerging through relationships.">
+    <meta property="og:url" content="https://www.perceptrum.net/news/connected-exhibitions.html">
+    <meta property="og:site_name" content="Perceptrum²">
+
+    <!-- Twitter -->
+    <meta name="twitter:card" content="summary">
+    <meta name="twitter:title" content="Connected Exhibitions | Perceptrum²">
+    <meta name="twitter:description" content="An exhibition conceived as a network of relationships between artworks, audiences and geographical locations.">
+
+    <!-- Stylesheets -->
+    <link rel="icon" href="../favicon/logo.jpg" type="image/jpeg">
     <script src="https://cdn.tailwindcss.com"></script>
-    <script>
-        tailwind.config = {
-            theme: {
-                extend: {
-                    fontFamily: {
-                        sans: ['Inter', 'sans-serif'],
-                    },
-                    animation: {
-                        'pulse-slow': 'pulse 3s cubic-bezier(0.4, 0, 0.6, 1) infinite',
-                        'progress-indeterminate': 'progress 2.5s ease-in-out infinite',
-                    },
-                    keyframes: {
-                        progress: {
-                            '0%': { transform: 'translateX(-100%)' },
-                            '50%': { transform: 'translateX(0%)' },
-                            '100%': { transform: 'translateX(100%)' },
-                        }
-                    }
-                }
-            }
-        }
-    </script>
+    <link rel="stylesheet" href="../style.css">
 </head>
-<body class="bg-slate-50 text-slate-900 dark:bg-slate-950 dark:text-slate-100 min-h-screen flex flex-col justify-between antialiased selection:bg-indigo-500 selection:text-white transition-colors duration-300">
 
-    <!-- Subtle Decorative Background Glow -->
-    <div class="fixed inset-0 overflow-hidden pointer-events-none -z-10">
-        <div class="absolute -top-40 -right-40 w-96 h-96 bg-indigo-500/10 dark:bg-indigo-500/20 rounded-full blur-3xl animate-pulse-slow"></div>
-        <div class="absolute -bottom-40 -left-40 w-96 h-96 bg-sky-500/10 dark:bg-sky-500/20 rounded-full blur-3xl animate-pulse-slow"></div>
+<body class="bg-gray-900 text-gray-200 font-['Inter']">
+
+    <!-- Navigation -->
+    <header class="w-full border-b border-gray-800">
+    <div class="max-w-7xl mx-auto px-6 py-5">
+        <a href="../index.html"
+           class="text-2xl font-bold tracking-wide text-white hover:opacity-80 transition-opacity"
+           aria-label="Perceptrum² home">
+            Perceptrum²
+        </a>
     </div>
+</header>
 
-    <!-- Top Header / Brand Placeholder -->
-    <header class="w-full max-w-5xl mx-auto px-6 py-8 flex items-center justify-between">
-        <div class="flex items-center gap-2.5">
-            <div class="w-8 h-8 rounded-xl bg-indigo-600 flex items-center justify-center shadow-sm shadow-indigo-600/20">
-                <svg class="w-4 h-4 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
-                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M13 10V3L4 14h7v7l9-11h-7z" />
-                </svg>
-            </div>
-            <span class="font-semibold text-lg tracking-tight">Perceptrum²</span>
-        </div>
-        <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-medium bg-amber-100 text-amber-800 dark:bg-amber-950/60 dark:text-amber-300 border border-amber-200/60 dark:border-amber-800/50">
-            <span class="w-1.5 h-1.5 rounded-full bg-amber-500 animate-ping"></span>
-            In Development
-        </span>
-    </header>
+    <!-- Main Content -->
+    <main class="max-w-5xl mx-auto px-6 py-16 md:py-24">
 
-    <!-- Main Centered Content -->
-    <main class="flex-grow flex items-center justify-center px-6 py-12">
-        <div class="w-full max-w-xl text-center space-y-8">
-            
-            <!-- Animated Construction / Tools Icon Badge -->
-            <div class="mx-auto w-16 h-16 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200/80 dark:border-slate-800 shadow-lg shadow-slate-200/40 dark:shadow-none flex items-center justify-center">
-                <svg class="w-8 h-8 text-indigo-600 dark:text-indigo-400" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
-                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.75" d="M19.428 15.428a2 2 0 00-1.022-.547l-2.387-.477a6 6 0 00-3.86.517l-.318.158a6 6 0 01-3.86.517L6.05 15.21a2 2 0 00-1.806.547M8 4h8l-1 1v5.172a2 2 0 00.586 1.414l5 5c1.26 1.26.367 3.414-1.415 3.414H4.828c-1.782 0-2.674-2.154-1.414-3.414l5-5A2 2 0 009 10.172V5L8 4z" />
-                </svg>
-            </div>
+        <article>
 
-            <!-- Heading & Subtext -->
-            <div class="space-y-4">
-                <h1 class="text-3xl sm:text-5xl font-bold tracking-tight text-slate-900 dark:text-white">
-                    Work in Progress
-                </h1>
-                <p class="text-base sm:text-lg text-slate-600 dark:text-slate-400 leading-relaxed max-w-md mx-auto">
-                    We're currently building something new and exciting. Our website is undergoing scheduled construction and will be launching soon.
-                </p>
-            </div>
+            <!-- Page Introduction -->
+            <header class="mb-20 pt-16 md:pt-24 reveal-element">
 
-            <!-- Subtle Animated Progress Bar -->
-            <div class="max-w-sm mx-auto space-y-2.5">
-                <div class="flex justify-between text-xs font-medium text-slate-500 dark:text-slate-400">
-                    <span>Building experience...</span>
-                    <span>75%</span>
+    <p class="text-yellow-500 uppercase tracking-widest text-sm font-semibold mb-6">
+        Artistic Framework · Perceptrum²
+    </p>
+
+    <h1 class="text-4xl md:text-6xl lg:text-7xl font-bold text-white leading-tight mb-8">
+        Connected Exhibitions
+    </h1>
+
+    <p class="text-xl md:text-2xl text-gray-400 leading-relaxed max-w-3xl">
+        From autonomous artworks to distributed artistic entities:
+        an exhibition conceived as a network of relationships.
+    </p>
+
+    <div class="w-20 h-1 bg-yellow-500 mt-10"></div>
+
+</header>
+
+
+            <!-- Beyond the Exhibition -->
+            <section id="beyond-the-exhibition"
+                     class="mb-16 reveal-element">
+
+                <h2 class="text-2xl md:text-3xl font-semibold text-white mb-7">
+                    Beyond the Exhibition as a Place
+                </h2>
+
+                <div class="space-y-5 text-gray-300 leading-relaxed text-lg">
+
+                    <p>
+                        An exhibition is conventionally understood as a collection of
+                        artworks brought together within a shared physical space.
+                        The works may relate through a curatorial theme, their spatial
+                        arrangement or the experience of moving among them. Yet the
+                        relationships established by an exhibition do not have to end
+                        at the boundaries of a room, a building or a city.
+                    </p>
+
+                    <p>
+                        Perceptrum² explores an expanded idea of exhibition making:
+                        artworks installed in different locations can remain connected
+                        and participate in a shared artistic experience. In this model,
+                        geographical distance is not simply an obstacle to overcome.
+                        It becomes one of the dimensions through which the work is
+                        composed.
+                    </p>
+
                 </div>
-                <div class="w-full h-2 bg-slate-200 dark:bg-slate-800 rounded-full overflow-hidden relative">
-                    <!-- Static base fill -->
-                    <div class="h-full w-3/4 bg-indigo-600 dark:bg-indigo-500 rounded-full relative overflow-hidden">
-                        <!-- Subtle shimmer overlay -->
-                        <div class="absolute inset-0 bg-gradient-to-r from-transparent via-white/30 to-transparent animate-progress-indeterminate"></div>
-                    </div>
+            </section>
+
+
+            <!-- Augmented Painting -->
+            <section id="augmented-painting"
+                     class="mb-16 reveal-element">
+
+                <h2 class="text-2xl md:text-3xl font-semibold text-white mb-7">
+                    From Augmented Painting to Connected Artworks
+                </h2>
+
+                <div class="space-y-5 text-gray-300 leading-relaxed text-lg">
+
+                    <p>
+                        The starting point is <em class="text-white">Augmented Painting</em>,
+                        the artistic medium developed by Perceptrum² through the
+                        <em class="text-white">Sounding Canvas</em> project. An Augmented
+                        Painting remains a painting: embedded sensing, computation,
+                        sound and communication extend its expressive capabilities
+                        without replacing its identity as a painted artwork.
+                    </p>
+
+                    <p>
+                        Each painting can possess its own visual identity, sonic
+                        behaviour and capacity to respond and communicate. It is
+                        therefore an autonomous artwork, but autonomy does not mean
+                        isolation. A painting can also become part of a wider system
+                        in which its behaviour is affected by relationships with other
+                        paintings and with the people encountering them.
+                    </p>
+
+                    <p>
+                        This perspective shifts the emphasis from interaction understood
+                        as an isolated action and response towards dialogue: between
+                        visitor and painting, painting and painting, audience and
+                        audience, and people experiencing the work in different places.
+                    </p>
+
+                    <p>
+                        The conceptual foundations of this shift are developed in
+                        <a href="https://luciamarock.github.io/PerceptrumDuo/stories/from-interactive-art-to-relational-painting.html"
+                           target="_blank"
+                           class="text-yellow-500 hover:text-yellow-400 underline underline-offset-4 transition-colors">
+                            From Interactive Art to Relational Painting
+                        </a>.
+                    </p>
+
                 </div>
-            </div>
+            </section>
 
-            <!-- Contact Action -->
-            <div class="pt-4 flex flex-col sm:flex-row items-center justify-center gap-3">
-                <a href="mailto:hello@perceptrum.net" class="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-6 py-3 rounded-xl bg-slate-900 text-white dark:bg-white dark:text-slate-900 font-medium text-sm hover:bg-slate-800 dark:hover:bg-slate-100 transition-all shadow-sm">
-                    <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
-                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" />
-                    </svg>
-                    Get in Touch
-                </a>
-                <button id="copyEmailBtn" type="button" onclick="copyEmail()" class="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-5 py-3 rounded-xl bg-white dark:bg-slate-900 text-slate-700 dark:text-slate-300 border border-slate-200 dark:border-slate-800 font-medium text-sm hover:bg-slate-50 dark:hover:bg-slate-800/80 transition-all">
-                    <span id="copyBtnText">hello@perceptrum.net</span>
-                    <svg id="copyIcon" class="w-4 h-4 text-slate-400" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
-                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 16H6a2 2 0 01-2-2V6a2 2 0 012-2h8a2 2 0 012 2v2m-6 12h8a2 2 0 002-2v-8a2 2 0 00-2-2h-8a2 2 0 00-2 2v8a2 2 0 002 2z" />
-                    </svg>
-                </button>
-            </div>
 
-        </div>
+            <!-- Network -->
+            <section id="network"
+                     class="mb-16 reveal-element">
+
+                <h2 class="text-2xl md:text-3xl font-semibold text-white mb-7">
+                    The Network as Artistic Material
+                </h2>
+
+                <div class="space-y-5 text-gray-300 leading-relaxed text-lg">
+
+                    <p>
+                        When artworks communicate, influence one another and respond
+                        to shared events, the network connecting them becomes more
+                        than an infrastructure. It becomes part of the artistic
+                        material.
+                    </p>
+
+                    <p>
+                        The behaviour of an individual artwork can contribute to the
+                        behaviour of the larger system; in turn, the wider network
+                        can shape the experience and possible responses of each
+                        artwork. Relationships are therefore not merely links between
+                        completed objects. They participate in the formation of a
+                        collective artistic experience.
+                    </p>
+
+                    <p>
+                        A connected artwork remains identifiable as an individual
+                        work while also taking part in something larger. The whole
+                        is not simply the sum of its components: it emerges through
+                        the relationships among them.
+                    </p>
+
+                </div>
+            </section>
+
+
+            <!-- Variational Framework -->
+            <section id="lattice"
+                     class="mb-16 reveal-element">
+
+                <h2 class="text-2xl md:text-3xl font-semibold text-white mb-7">
+                    A Relational Perspective: From Simples to the Lattice
+                </h2>
+
+                <div class="space-y-5 text-gray-300 leading-relaxed text-lg">
+
+                    <p>
+                        This understanding resonates with a broader theoretical
+                        investigation developed by Luciano Ciamarone in the
+                        <em class="text-white">Variational Geometric Framework</em>.
+                        In that framework, the Simple is a geometric entity whose
+                        state and evolution are shaped both by its intrinsic
+                        properties and by its interactions with neighbouring
+                        Simples. A lattice of such entities forms a network in which
+                        local changes can influence neighbouring elements and,
+                        through their connections, the wider system.
+                    </p>
+
+                    <p>
+                        The connection with Perceptrum's artistic practice is
+                        conceptual rather than a claim that artworks are literally
+                        physical Simples. It offers a way to think about autonomous
+                        elements whose relationships are constitutive of a larger
+                        evolving whole.
+                    </p>
+
+                    <p>
+                        In this analogy, an Augmented Painting can be considered a
+                        node within an artistic network. Its relationships with other
+                        paintings are not external additions: they help define the
+                        collective behaviour and experience of the connected system.
+                        A local encounter may have consequences beyond the place
+                        where it occurs.
+                    </p>
+
+                    <p>
+                        Read the
+                        <a href="https://luciamarock.github.io/Academics/VariationalFramework/theory.html"
+                           target="_blank"
+                           class="text-yellow-500 hover:text-yellow-400 underline underline-offset-4 transition-colors">
+                            Variational Geometric Framework
+                        </a>
+                        for the theoretical development of the Simple, interaction
+                        and lattice.
+                    </p>
+
+                </div>
+            </section>
+
+
+            <!-- Distributed Exhibition -->
+            <section id="distributed-exhibition"
+                     class="mb-16 reveal-element">
+
+                <h2 class="text-2xl md:text-3xl font-semibold text-white mb-7">
+                    The Distributed Exhibition
+                </h2>
+
+                <div class="space-y-5 text-gray-300 leading-relaxed text-lg">
+
+                    <p>
+                        A Connected Exhibition extends this relational approach
+                        beyond a single exhibition space. Multiple groups of
+                        Augmented Paintings, installed in different venues, can
+                        remain connected and participate in a common artistic
+                        dialogue.
+                    </p>
+
+                    <p>
+                        Visitors do not encounter only the works physically present
+                        around them. Through the relationships established among
+                        the artworks, their actions and experiences can become part
+                        of an event shared with audiences elsewhere. Each venue
+                        presents a situated experience, while also participating
+                        in a larger distributed work.
+                    </p>
+
+                    <p>
+                        The exhibition is consequently not just a set of parallel
+                        displays or a remote transmission between locations. It is
+                        an artistic structure whose identity emerges through the
+                        connections among its artworks, audiences and places.
+                    </p>
+
+                </div>
+            </section>
+
+
+            <!-- Entangled Variations -->
+            <section id="entangled-variations"
+                     class="mb-16 reveal-element">
+
+                <h2 class="text-2xl md:text-3xl font-semibold text-white mb-7">
+                    Entangled Variations
+                </h2>
+
+                <div class="space-y-5 text-gray-300 leading-relaxed text-lg">
+
+                    <p>
+                        <em class="text-white">Entangled Variations</em> develops this
+                        approach through a distributed exhibition connecting Pescara
+                        and Barcelona. Groups of Sounding Canvases installed in the
+                        two locations are conceived as parts of one artistic project,
+                        rather than as two independent exhibitions linked only by
+                        their simultaneous presentation.
+                    </p>
+
+                    <p>
+                        The distance between the venues becomes part of the
+                        composition: artworks and audiences in one location can
+                        participate in relationships extending to the other.
+                        The work is experienced locally, but its artistic structure
+                        reaches beyond each individual venue.
+                    </p>
+
+                    <p>
+                        <a href="../big-events/entangled-variations/"
+                           class="text-yellow-500 hover:text-yellow-400 underline underline-offset-4 transition-colors">
+                            Explore Entangled Variations
+                        </a>
+                        to discover the project.
+                    </p>
+
+                </div>
+            </section>
+
+
+            <!-- Artistic Ecosystem -->
+            <section id="relational-painting"
+                     class="mb-16 reveal-element">
+
+                <h2 class="text-2xl md:text-3xl font-semibold text-white mb-7">
+                    Towards a Relational Artistic Ecosystem
+                </h2>
+
+                <div class="space-y-5 text-gray-300 leading-relaxed text-lg">
+
+                    <p>
+                        Connected Exhibitions are part of Perceptrum²'s broader
+                        exploration of relationships as artistic material. The
+                        painting expands beyond its physical surface through its
+                        capacity to communicate; the exhibition expands beyond its
+                        physical venue through the relationships among artworks
+                        and audiences.
+                    </p>
+
+                    <p>
+                        In this vision, an exhibition is not only a place where
+                        artworks are displayed. It is a distributed and evolving
+                        artistic entity, formed through dialogue across objects,
+                        people, institutions and cultures.
+                    </p>
+
+                    <p>
+                        The aim is not simply to connect distant exhibitions, but
+                        to create artworks and exhibition structures whose meaning
+                        and behaviour emerge through those connections.
+                    </p>
+
+                </div>
+            </section>
+
+
+            <!-- Related Sections -->
+            <section class="mt-20 pt-10 border-t border-gray-800 reveal-element">
+
+                <h2 class="text-xl font-semibold text-white mb-6">
+                    Explore Perceptrum²
+                </h2>
+
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-5">
+
+                    <a href="../works/"
+                       class="block bg-gray-800/60 p-6 rounded-xl border border-gray-700
+                              transition-all duration-300 ease-in-out
+                              hover:bg-gray-800 hover:border-yellow-500/60
+                              hover:-translate-y-1 hover:shadow-lg hover:shadow-yellow-500/10">
+
+                        <h3 class="text-lg font-semibold text-white mb-2">
+                            Works
+                        </h3>
+
+                        <p class="text-sm text-gray-400 leading-relaxed">
+                            Discover the artistic works and Augmented Paintings
+                            developed by Perceptrum².
+                        </p>
+
+                    </a>
+
+                    <a href="../big-events/"
+                       class="block bg-gray-800/60 p-6 rounded-xl border border-gray-700
+                              transition-all duration-300 ease-in-out
+                              hover:bg-gray-800 hover:border-yellow-500/60
+                              hover:-translate-y-1 hover:shadow-lg hover:shadow-yellow-500/10">
+
+                        <h3 class="text-lg font-semibold text-white mb-2">
+                            Big Events
+                        </h3>
+
+                        <p class="text-sm text-gray-400 leading-relaxed">
+                            Explore larger artistic projects connecting works,
+                            places and audiences.
+                        </p>
+
+                    </a>
+
+                    <a href="../research/"
+                       class="block bg-gray-800/60 p-6 rounded-xl border border-gray-700
+                              transition-all duration-300 ease-in-out
+                              hover:bg-gray-800 hover:border-yellow-500/60
+                              hover:-translate-y-1 hover:shadow-lg hover:shadow-yellow-500/10">
+
+                        <h3 class="text-lg font-semibold text-white mb-2">
+                            Research
+                        </h3>
+
+                        <p class="text-sm text-gray-400 leading-relaxed">
+                            Discover the theoretical investigations behind
+                            the artistic practice.
+                        </p>
+
+                    </a>
+
+                </div>
+
+            </section>
+
+        </article>
+
     </main>
 
-    <!-- Bottom Footer with Social Icon Placeholders -->
-    <footer class="w-full max-w-5xl mx-auto px-6 py-8 border-t border-slate-200/70 dark:border-slate-800/70 flex flex-col sm:flex-row items-center justify-between gap-4 text-sm text-slate-500 dark:text-slate-400">
-        <p>&copy; <span id="year">2026</span> Perceptrum². All rights reserved.</p>
-        
+
+    <!-- Footer -->
+    <footer class="border-t border-gray-800 mt-16">
+
+        <div class="max-w-7xl mx-auto px-6 py-10 text-center">
+
+            <p class="text-gray-400 text-sm mb-3">
+                Perceptrum² · Luciano Ciamarone &amp; Dora Motèque
+            </p>
+
+            <a href="../index.html"
+               class="text-yellow-500 hover:text-yellow-400 text-sm transition-colors">
+                Perceptrum²
+            </a>
+
+        </div>
+
     </footer>
 
-    <!-- Minimal Script for Dynamic Year & Copy-to-Clipboard -->
-    <script>
-        // Set current year automatically
-        document.getElementById('year').textContent = new Date().getFullYear();
 
-        // Copy email helper using execCommand for iframe compatibility
-        function copyEmail() {
-            const email = 'hello@perceptrum.net';
-            const tempInput = document.createElement('input');
-            tempInput.value = email;
-            document.body.appendChild(tempInput);
-            tempInput.select();
-            try {
-                document.execCommand('copy');
-                const btnText = document.getElementById('copyBtnText');
-                btnText.textContent = 'Copied!';
-                setTimeout(() => {
-                    btnText.textContent = email;
-                }, 2000);
-            } catch (err) {
-                console.error('Failed to copy email:', err);
-            }
-            document.body.removeChild(tempInput);
-        }
-    </script>
+    <!-- Site Scripts -->
+    <script src="../script.js"></script>
+
 </body>
 </html>
+
