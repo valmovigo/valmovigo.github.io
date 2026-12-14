@@ -13,7 +13,7 @@ ap:AugmentedPaintingOntology rdf:type owl:Ontology ;
     rdfs:label "Augmented Painting Ontology" ;
     rdfs:comment "Ontology defining Augmented Painting as an interactive, adaptive, and AI-driven art form developed by Perceptrum²." ;
     schema:creator <https://www.perceptrum.net/#organization> ;
-    owl:versionInfo "1.0" .
+    owl:versionInfo "1.1" .
 
 ############################################################
 # CORE CLASSES & HIERARCHY
@@ -44,6 +44,20 @@ ap:AugmentedPainting rdf:type owl:Class ;
     rdfs:seeAlso <https://www.perceptrum.net/ontology/augmented-painting.html>, 
                  <https://www.wikidata.org/wiki/Q137104541> .
 
+ap:InhabitableAugmentedPainting rdf:type owl:Class ;
+    rdfs:subClassOf ap:AugmentedPainting ;
+    rdfs:label "Inhabitable Augmented Painting" ;
+    rdfs:comment """
+    An Augmented Painting whose physical composition extends
+    beyond a conventional two-dimensional surface into an
+    inhabitable spatial structure. Through sensing, computation,
+    sound and interaction, the extended painting establishes an
+    evolving relationship with the people who inhabit and engage
+    with it. Human presence and movement become integral elements
+    of its expressive and behavioural dimensions.
+    """ ;
+    rdfs:seeAlso <https://www.perceptrum.net/augmented-painting/subclasses/inhabitable-augmented-painting.html> .
+
 
 ap:SoundingCanvas rdf:type ap:AugmentedPainting, owl:NamedIndividual ;
     rdfs:label "Sounding Canvas" ;
@@ -62,6 +76,13 @@ ap:SoundingCanvas rdf:type ap:AugmentedPainting, owl:NamedIndividual ;
     ap:usesMachineLearning true .
     
     
+ap:SoundingStage rdf:type ap:InhabitableAugmentedPainting, owl:NamedIndividual ;
+    rdfs:label "Sounding Stage" ;
+    schema:creator <https://www.perceptrum.net/#organization> ;
+    schema:url <https://www.perceptrum.net/augmented-painting/examples/sounding-stage.html> ;
+    schema:citation <https://doi.org/10.48550/arXiv.2612.13008> ;
+    rdfs:seeAlso <https://www.wikidata.org/wiki/Q137104746> .
+
 ############################################################
 # CORE PROPERTIES
 ############################################################
