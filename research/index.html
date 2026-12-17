@@ -23,6 +23,7 @@
 <meta property="og:description" content="Research materials exploring perception, relational systems, and augmented painting within the Perceptrum² practice.">
 <meta property="og:url" content="https://www.perceptrum.net/research/">
 <meta property="og:image" content="https://www.perceptrum.net/images/cover_photo.png">
+    <meta property="og:site_name" content="Perceptrum²">
 
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Research | Perceptrum²">
@@ -31,41 +32,66 @@
 
     <script src="https://cdn.tailwindcss.com"></script>
             
+    
     <script type="application/ld+json">
-  {
-  "@context": "https://schema.org",
-  "@type": "CollectionPage",
-  "name": "Research | Perceptrum²",
-  "url": "https://www.perceptrum.net/research/",
-  "about": {
-    "@type": "Organization",
-    "name": "Perceptrum²",
-    "sameAs": "https://www.wikidata.org/wiki/Q136547945"
-  },
-  "hasPart": [
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "CollectionPage",
+          "@id": "https://www.perceptrum.net/research/",
+          "name": "Research | Perceptrum²",
+          "url": "https://www.perceptrum.net/research/",
+          "about": {
+            "@type": "Organization",
+            "@id": "perceptrum-org",
+            "name": "Perceptrum²",
+            "url": "https://www.perceptrum.net/",
+            "sameAs": "https://www.wikidata.org/wiki/Q136547945"
+          },
+          "hasPart": [
             {
-                "@type": "CollectionPage",
-                "name": "Field Studies",
-                "url": "https://www.perceptrum.net/research/exhibitions.html"
+              "@type": "CollectionPage",
+              "name": "Field Studies & Events",
+              "url": "https://www.perceptrum.net/research/exhibitions.html"
             },
             {
-                "@type": "CollectionPage",
-                "name": "Writings",
-                "url": "https://www.perceptrum.net/research/press.html"
+              "@type": "CollectionPage",
+              "name": "Writings & Papers",
+              "url": "https://www.perceptrum.net/research/press.html"
             },
             {
-                "@type": "CollectionPage",
-                "name": "Essays",
-                "url": "https://luciamarock.github.io/PerceptrumDuo/stories/"
+              "@type": "CollectionPage",
+              "name": "Essays",
+              "url": "https://luciamarock.github.io/PerceptrumDuo/stories/"
             },
             {
-                "@type": "WebPage",
-                "name": "Ecosystem",
-                "url": "https://luciamarock.github.io/PerceptrumDuo/ecosystem"
+              "@type": "WebPage",
+              "name": "Ecosystem",
+              "url": "https://luciamarock.github.io/PerceptrumDuo/ecosystem"
             }
-  ]
-}
-  </script>
+          ]
+        },
+        {
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Home",
+              "item": "https://www.perceptrum.net/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "Research",
+              "item": "https://www.perceptrum.net/research/"
+            }
+          ]
+        }
+      ]
+    }
+    </script> 
     
     <link rel="stylesheet" href="../style.css">
 </head>
