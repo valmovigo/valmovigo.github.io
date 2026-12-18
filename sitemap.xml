@@ -106,6 +106,12 @@
 </url>
     
 <url>
+  <loc>https://www.perceptrum.net/augmented-painting/subclasses/inhabitable-augmented-painting.html</loc>
+  <changefreq>monthly</changefreq>
+  <priority>0.8</priority>
+</url>
+    
+<url>
   <loc>https://www.perceptrum.net/ontology/</loc>
   <changefreq>monthly</changefreq>
   <priority>0.8</priority>
